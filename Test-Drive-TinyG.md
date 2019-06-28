@@ -10,7 +10,7 @@ From here you may want to look at
 * [TinyG Tuning](TinyG-Tuning)
 * [Sending Gcode files to TinyG](TinyG-Sending-Files)
 
-##Self Tests
+## Self Tests
 
 The following self tests can be run from the command line. Format is $test=1 for text mode, {test:1} for JSON mode
 <pre>
