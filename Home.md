@@ -29,7 +29,7 @@ Please come visit / join any or all of the above.
 ### More Setup, Tuning, and Specialized Uses
 * [More Setup Info](Initial-Setup)
 * [TinyG Tuning](TinyG-Tuning)
-* [Homing and Limit Switch setup] (Homing-and-Limits-Description-and-Operation) and [Troubleshooting Homing](Homing-and-Limits-Setup-and-Troubleshooting)
+* [Homing and Limit Switch setup](Homing-and-Limits-Description-and-Operation) and [Troubleshooting Homing](Homing-and-Limits-Setup-and-Troubleshooting)
 * [Updating Firmware](https://github.com/synthetos/TinyG/wiki/TinyG-Updating-Firmware)
 * [Firmware Download Page](http://synthetos.github.io/)
 
