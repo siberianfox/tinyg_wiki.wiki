@@ -1,5 +1,7 @@
 TinyG and G2 Core use **6th-order jerk-controlled** motion planning in real-time. Other motion control systems (both open-source and most proprietary) use **constant acceleration** motion planning for real-time applications. This page explains what those terms mean, and the differences and benefits of controlled-jerk motion planning.
 
+As a point of clarification, g2core performs true jerk-bound 6th order planning, which plans non-zero jerk transitions between moves. It is not simply a 2nd order planner that plugs in higher order acceleration ramps. This allows moves to be executed as fast as possible while observing jerk limits, achieving smoother motion than is possible with lower order planners.
+
 ## Why Does It Matter?
 Simply put, controlled jerk ("S-curve") motion planning provides better machining results than constant acceleration motion planning. Benefits include:
 
