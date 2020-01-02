@@ -1,4 +1,4 @@
-The TinyG project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. TinyG is meant to be a complete embedded solution for small/medium motor control. Here are some of the main features of the v8 hardware.   [**You can purchase a TinyG V8 here.**](https://synthetos.myshopify.com/collections/assembled-electronics/products/tinyg)
+TinyG项目是一个多轴运动控制系统。它设计用于CNC应用和其它需要高精度运动控制的应用。TinyG致力成为一个用于小型/中型的完整的嵌入式解决方案。这里列举一些V8硬件上的主要特性。[**你可以在这里购买TinyG V8.**](https://synthetos.myshopify.com/collections/assembled-electronics/products/tinyg)
 
 * Integrated motion control system with embedded microcontroller (Atmel ATxmega192) 
 * 4 stepper motor drivers (TI DRV8818) integrated on a ~4 inch square board 
